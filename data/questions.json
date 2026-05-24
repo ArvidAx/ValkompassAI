@@ -1,0 +1,300 @@
+{
+  "topics": {
+    "Ekonomi": [
+      {
+        "id": "ek_1",
+        "question": "Återinför förmögenhetsskatten och höj skatterna för höginkomsttagare för att minska klyftorna.",
+        "options": ["Helt för", "Ganska för", "Ganska emot", "Helt emot"]
+      },
+      {
+        "id": "ek_2",
+        "question": "Fastighetsskatten bör höjas för lyxvillor.",
+        "options": ["Helt för", "Ganska för", "Ganska emot", "Helt emot"]
+      },
+      {
+        "id": "ek_3",
+        "question": "Skatten på Investeringssparkonto (ISK) bör sänkas för att gynna småsparande.",
+        "options": ["Helt för", "Ganska för", "Ganska emot", "Helt emot"]
+      },
+      {
+        "id": "ek_4",
+        "question": "Sverige bör införa en extra skatt på bankernas övervinster för att finansiera välfärden.",
+        "options": ["Helt för", "Ganska för", "Ganska emot", "Helt emot"]
+      },
+      {
+        "id": "ek_5",
+        "question": "Brytpunkten för när man börjar betala statlig inkomstskatt bör höjas så att färre löntagare betalar den.",
+        "options": ["Helt för", "Ganska för", "Ganska emot", "Helt emot"]
+      },
+      {
+        "id": "ek_6",
+        "question": "Momsen på livsmedel och basvaror bör sänkas permanent.",
+        "options": ["Helt för", "Ganska för", "Ganska emot", "Helt emot"]
+      },
+      {
+        "id": "ek_7",
+        "question": "Det bör återinföras en arvsskatt på mycket stora arv och generationsskiften.",
+        "options": ["Helt för", "Ganska för", "Ganska emot", "Helt emot"]
+      }
+    ],
+    "Miljö": [
+      {
+        "id": "mi_1",
+        "question": "Klimat- och miljöpolitiska mål bör prioriteras även om det leder till högre bränslepriser för konsumenter.",
+        "options": ["Helt för", "Ganska för", "Ganska emot", "Helt emot"]
+      },
+      {
+        "id": "mi_2",
+        "question": "Sverige bör satsa kraftigt på ny kärnkraft framför vind- och solkraft för att säkra stabil elförsörjning.",
+        "options": ["Helt för", "Ganska för", "Ganska emot", "Helt emot"]
+      },
+      {
+        "id": "mi_3",
+        "question": "Flygskatten bör höjas kraftigt för att minska koldioxidutsläppen från in- och utrikesflyg.",
+        "options": ["Helt för", "Ganska för", "Ganska emot", "Helt emot"]
+      },
+      {
+        "id": "mi_4",
+        "question": "Staten bör ge mycket större subventioner för inköp av elbilar för privatpersoner.",
+        "options": ["Helt för", "Ganska för", "Ganska emot", "Helt emot"]
+      },
+      {
+        "id": "mi_5",
+        "question": "Sverige bör bygga ut höghastighetståg mellan storstäderna även om det kräver stora statliga lån.",
+        "options": ["Helt för", "Ganska för", "Ganska emot", "Helt emot"]
+      },
+      {
+        "id": "mi_6",
+        "question": "Skogsägare bör kompenseras mer för att låta gammal naturskog stå kvar istället för att avverka den.",
+        "options": ["Helt för", "Ganska för", "Ganska emot", "Helt emot"]
+      },
+      {
+        "id": "mi_7",
+        "question": "Sverige bör tillåta brytning av uran och sällsynta jordartsmetaller för den gröna omställningen även om det påverkar lokal natur.",
+        "options": ["Helt för", "Ganska för", "Ganska emot", "Helt emot"]
+      }
+    ],
+    "Lag och ordning": [
+      {
+        "id": "lo_1",
+        "question": "Straffen för gängkriminalitet bör skärpas ytterligare, även för unga lagöverträdare.",
+        "options": ["Helt för", "Ganska för", "Ganska emot", "Helt emot"]
+      },
+      {
+        "id": "lo_2",
+        "question": "Polisen ska ha rätt att upprätta visitationszoner i brottsutsatta områden utan konkret brottsmisstanke.",
+        "options": ["Helt för", "Ganska för", "Ganska emot", "Helt emot"]
+      },
+      {
+        "id": "lo_3",
+        "question": "Polisen bör få använda ansiktsigenkänning via AI i realtid på allmänna platser för att söka efter efterlysta kriminella.",
+        "options": ["Helt för", "Ganska för", "Ganska emot", "Helt emot"]
+      },
+      {
+        "id": "lo_4",
+        "question": "Straffrabatten för unga brottslingar mellan 18 och 21 år bör tas bort helt för alla grova brott.",
+        "options": ["Helt för", "Ganska för", "Ganska emot", "Helt emot"]
+      },
+      {
+        "id": "lo_5",
+        "question": "Sverige bör tillåta anonyma vittnen i brottmål för att skydda vittnen från gänghot.",
+        "options": ["Helt för", "Ganska för", "Ganska emot", "Helt emot"]
+      },
+      {
+        "id": "lo_6",
+        "question": "Utvisning på livstid bör vara obligatoriskt för alla utländska medborgare som döms för allvarliga vålds- eller sexualbrott.",
+        "options": ["Helt för", "Ganska för", "Ganska emot", "Helt emot"]
+      },
+      {
+        "id": "lo_7",
+        "question": "Fler ungdomsfängelser under statlig ledning bör inrättas för unga brottslingar under 18 år.",
+        "options": ["Helt för", "Ganska för", "Ganska emot", "Helt emot"]
+      }
+    ],
+    "Välfärd och skola": [
+      {
+        "id": "vs_1",
+        "question": "Det bör införas ett totalförbud mot att ta ut vinst från skattemedel i privata friskolor.",
+        "options": ["Helt för", "Ganska för", "Ganska emot", "Helt emot"]
+      },
+      {
+        "id": "vs_2",
+        "question": "Statliga medel till vården ska öronmärkas hårdare för att minska regionala vårdköer.",
+        "options": ["Helt för", "Ganska för", "Ganska emot", "Helt emot"]
+      },
+      {
+        "id": "vs_3",
+        "question": "Betyg bör införas redan från årskurs 4 i den svenska grundskolan.",
+        "options": ["Helt för", "Ganska för", "Ganska emot", "Helt emot"]
+      },
+      {
+        "id": "vs_4",
+        "question": "Det fria skolvalet bör reformeras och styras mer av närhetsprincipen för att minska segregationen.",
+        "options": ["Helt för", "Ganska för", "Ganska emot", "Helt emot"]
+      },
+      {
+        "id": "vs_5",
+        "question": "Privata utförare inom hemtjänst och äldreomsorg bör förbjudas att ta ut vinst.",
+        "options": ["Helt för", "Ganska för", "Ganska emot", "Helt emot"]
+      },
+      {
+        "id": "vs_6",
+        "question": "Det nationella modersmålsstödet för barn i skolan bör begränsas för att prioritera svenskundervisning.",
+        "options": ["Helt för", "Ganska för", "Ganska emot", "Helt emot"]
+      },
+      {
+        "id": "vs_7",
+        "question": "Staten bör ta över hela ansvaret för skolan från kommunerna för att garantera likvärdig utbildning.",
+        "options": ["Helt för", "Ganska för", "Ganska emot", "Helt emot"]
+      }
+    ],
+    "Sjukvård": [
+      {
+        "id": "sj_1",
+        "question": "Staten bör ta över hela ansvaret för sjukvården från regionerna för att säkra en likvärdig vård.",
+        "options": ["Helt för", "Ganska för", "Ganska emot", "Helt emot"]
+      },
+      {
+        "id": "sj_2",
+        "question": "Det bör vara tillåtet för patienter att använda privata sjukvårdsförsäkringar för att få snabbare vård.",
+        "options": ["Helt för", "Ganska för", "Ganska emot", "Helt emot"]
+      },
+      {
+        "id": "sj_3",
+        "question": "Antalet privata vårdcentraler bör begränsas i storstäderna för att tvinga fram mer vård på landsbygden.",
+        "options": ["Helt för", "Ganska för", "Ganska emot", "Helt emot"]
+      },
+      {
+        "id": "sj_4",
+        "question": "Ersättningen till vårdpersonal bör höjas kraftigt genom riktade statliga medel.",
+        "options": ["Helt för", "Ganska för", "Ganska emot", "Helt emot"]
+      },
+      {
+        "id": "sj_5",
+        "question": "Sjukvården bör digitaliseras ytterligare och patienter bör i första hand träffa läkare online vid enklare besvär.",
+        "options": ["Helt för", "Ganska för", "Ganska emot", "Helt emot"]
+      },
+      {
+        "id": "sj_6",
+        "question": "Det bör införas ett statligt högkostnadsskydd för tandvård så att det likställs med vanlig sjukvård.",
+        "options": ["Helt för", "Ganska för", "Ganska emot", "Helt emot"]
+      },
+      {
+        "id": "sj_7",
+        "question": "Förlossningsvården i Sverige bör samordnas nationellt och garanteras mer resurser för att undvika platsbrist.",
+        "options": ["Helt för", "Ganska för", "Ganska emot", "Helt emot"]
+      }
+    ],
+    "Migration och integration": [
+      {
+        "id": "mg_1",
+        "question": "Sverige bör föra en mycket stramare migrationspolitik och aktivt uppmuntra återvandring.",
+        "options": ["Helt för", "Ganska för", "Ganska emot", "Helt emot"]
+      },
+      {
+        "id": "mg_2",
+        "question": "Det ska krävas godkänt språkprov i svenska och samhällskunskap för att erhålla svenskt medborgarskap.",
+        "options": ["Helt för", "Ganska för", "Ganska emot", "Helt emot"]
+      },
+      {
+        "id": "mg_3",
+        "question": "Rätten till anhöriginvandring bör stramas åt ytterligare för att dämpa belastningen på samhället.",
+        "options": ["Helt för", "Ganska för", "Ganska emot", "Helt emot"]
+      },
+      {
+        "id": "mg_4",
+        "question": "Asylsökande bör bo på statliga mottagningscenter under hela asylprocessen istället för i eget boende (EBO).",
+        "options": ["Helt för", "Ganska för", "Ganska emot", "Helt emot"]
+      },
+      {
+        "id": "mg_5",
+        "question": "Tidsbegränsade uppehållstillstånd bör vara huvudregel istället för permanenta uppehållstillstånd.",
+        "options": ["Helt för", "Ganska för", "Ganska emot", "Helt emot"]
+      },
+      {
+        "id": "mg_6",
+        "question": "Modersmålsundervisning i skolan bör avskaffas för att frigöra tid för svenskundervisning.",
+        "options": ["Helt för", "Ganska för", "Ganska emot", "Helt emot"]
+      },
+      {
+        "id": "mg_7",
+        "question": "Svenskt medborgarskap ska kunna återkallas för personer som begår allvarliga brott eller har kopplingar till terrorism.",
+        "options": ["Helt för", "Ganska för", "Ganska emot", "Helt emot"]
+      }
+    ],
+    "Arbetsmarknad": [
+      {
+        "id": "ab_1",
+        "question": "Arbetsrätten (LAS) bör göras mer flexibel för att underlätta för mindre företag att anställa och säga upp.",
+        "options": ["Helt för", "Ganska för", "Ganska emot", "Helt emot"]
+      },
+      {
+        "id": "ab_2",
+        "question": "Ersättningen i A-kassan och andra bidrag bör sänkas för att motivera fler arbetslösa att söka lediga jobb.",
+        "options": ["Helt för", "Ganska för", "Ganska emot", "Helt emot"]
+      },
+      {
+        "id": "ab_3",
+        "question": "Sverige bör lagstifta om en successiv arbetstidsförkortning till 35 eller 30 timmar i veckan.",
+        "options": ["Helt för", "Ganska för", "Ganska emot", "Helt emot"]
+      },
+      {
+        "id": "ab_4",
+        "question": "Kraven på arbetskraftsinvandring från länder utanför EU bör stramas åt kraftigt för att motverka lönedumpning.",
+        "options": ["Helt för", "Ganska för", "Ganska emot", "Helt emot"]
+      },
+      {
+        "id": "ab_5",
+        "question": "Staten bör införa lägre ingångslöner för unga och nyanlända för att underlätta deras inträde på arbetsmarknaden.",
+        "options": ["Helt för", "Ganska för", "Ganska emot", "Helt emot"]
+      },
+      {
+        "id": "ab_6",
+        "question": "Kollektivavtal bör vara ett absolut krav vid alla offentliga upphandlingar.",
+        "options": ["Helt för", "Ganska för", "Ganska emot", "Helt emot"]
+      },
+      {
+        "id": "ab_7",
+        "question": "Det bör införas hårdare ekonomiska sanktioner mot företag som använder illegal arbetskraft.",
+        "options": ["Helt för", "Ganska för", "Ganska emot", "Helt emot"]
+      }
+    ],
+    "Utrikespolitik och försvar": [
+      {
+        "id": "uf_1",
+        "question": "Sverige bör kraftigt öka det statliga biståndet till utvecklingsländer för att bidra till global rättvisa.",
+        "options": ["Helt för", "Ganska för", "Ganska emot", "Helt emot"]
+      },
+      {
+        "id": "uf_2",
+        "question": "Försvarsanslagen bör öka ytterligare utöver NATO:s tvåprocentsmål för att möta säkerhetsläget.",
+        "options": ["Helt för", "Ganska för", "Ganska emot", "Helt emot"]
+      },
+      {
+        "id": "uf_3",
+        "question": "Sverige bör tillåta permanenta NATO-baser och placering av kärnvapen på svenskt territorium i fredstid.",
+        "options": ["Helt för", "Ganska för", "Ganska emot", "Helt emot"]
+      },
+      {
+        "id": "uf_4",
+        "question": "Bistånd till länder som inte samarbetar vid återtagande av sina egna medborgare som utvisats från Sverige bör dras in.",
+        "options": ["Helt för", "Ganska för", "Ganska emot", "Helt emot"]
+      },
+      {
+        "id": "uf_5",
+        "question": "Sverige bör verka för att EU inför ännu hårdare ekonomiska och diplomatiska sanktioner mot Ryssland.",
+        "options": ["Helt för", "Ganska för", "Ganska emot", "Helt emot"]
+      },
+      {
+        "id": "uf_6",
+        "question": "Sverige bör lämna EU-samarbetet om unionens överstatliga makt fortsätter att öka.",
+        "options": ["Helt för", "Ganska för", "Ganska emot", "Helt emot"]
+      },
+      {
+        "id": "uf_7",
+        "question": "Det militära och humanitära stödet till Ukraina bör utökas och garanteras på ett långsiktigt sätt.",
+        "options": ["Helt för", "Ganska för", "Ganska emot", "Helt emot"]
+      }
+    ]
+  }
+}
